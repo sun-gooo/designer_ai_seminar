@@ -9,13 +9,12 @@ HTML・CSS・JavaScriptを書いたことがなくても進められます。
 
 | | 項目 | できるようになること |
 |:-:|---|---|
-| 1 | [Claudeのチケットからアカウントを作成する](docs/01-claude-account.md) | Claudeが使えるようになる |
-| 2 | [Visual Studio Codeをインストールする](docs/02-install-vscode.md) | 制作に使うアプリが入る |
-| 3 | [Visual Studio CodeからClaudeを使えるようにする](docs/03-claude-in-vscode.md) | アプリの中でAIに依頼できる |
-| 4 | [プロジェクトフォルダの作成](docs/04-project-folder.md) | サイトのファイルを置く場所ができる |
-| 5 | [CLAUDE.mdの内容を書き換える](docs/05-claude-md.md) | AIに制作ルールを伝えられる |
-| 6 | [デザインに対して、AIにコーディングさせる方法](docs/06-ai-coding.md) | デザインがWebページになる |
-| 7 | [Netlifyを使って、インターネット上にサイトを公開する](docs/07-netlify.md) | URLで人に見せられる |
+| 1 | [Visual Studio Codeをインストールする](docs/01-install-vscode.md) | 制作に使うアプリが入る |
+| 2 | [Visual Studio CodeからClaudeを使えるようにする](docs/02-claude-in-vscode.md) | アプリの中でAIに依頼できる |
+| 3 | [プロジェクトフォルダの作成](docs/03-project-folder.md) | サイトのファイルを置く場所ができる |
+| 4 | [CLAUDE.mdの内容を書き換える](docs/04-claude-md.md) | AIに制作ルールを伝えられる |
+| 5 | [デザインに対して、AIにコーディングさせる方法](docs/05-ai-coding.md) | デザインがWebページになる |
+| 6 | [Netlifyを使って、インターネット上にサイトを公開する](docs/06-netlify.md) | URLで人に見せられる |
 
 ## 用意するもの
 
@@ -40,5 +39,3 @@ HTML・CSS・JavaScriptを書いたことがなくても進められます。
 - [my-first-site](my-first-site)：ハンズオンで使うプロジェクトフォルダ（手順4でダウンロードします）
   - [CLAUDE.md](my-first-site/CLAUDE.md)：AIへの制作ルール（手順5で書き換えます）
 
-> [!NOTE]
-> 手順は2026年11月時点の情報です。各サービスの画面や料金は変わることがあります。画面が手順と違うときは、講師に声をかけてください。
